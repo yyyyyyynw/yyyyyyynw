@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:7C3AED&height=200&section=header&text=Kelvin%20YAU&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Information%20Engineering%20%40%20CUHK%20%C2%B7%20Embedded%20%26%20Applied%20ML&descAlignY=60&descSize=17" alt="Kelvin YAU — Information Engineering at CUHK" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:7C3AED&height=200&section=header&text=Kelvin%20YAU&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Information%20Engineering%20%40%20CUHK%20%C2%B7%20Embedded%20and%20Applied%20ML&descAlignY=60&descSize=17" alt="Kelvin YAU — Information Engineering at CUHK" width="100%" />
 
 <a href="https://github.com/yyyyyyynw">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=680&lines=Hi+there%2C+I'm+Kelvin+%F0%9F%91%8B;Information+Engineering+student+%40+CUHK;STM32+firmware%2C+WebAuthn+labs%2C+speech+ML" alt="Typing SVG" />
