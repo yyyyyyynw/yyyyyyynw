@@ -21,6 +21,7 @@
 
 <br />
 
+<a href="https://kelvinyau1.pages.dev/"><img src="https://img.shields.io/badge/Website-kelvinyau1.pages.dev-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal website" /></a>
 <a href="mailto:yaunganwai@gmail.com"><img src="https://img.shields.io/badge/Email-yaunganwai%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/yyyyyyynw?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 <a href="https://www.cuhk.edu.hk/"><img src="https://img.shields.io/badge/CUHK-Information%20Engineering-7C3AED?style=for-the-badge&logo=googlescholar&logoColor=white" alt="CUHK" /></a>
@@ -115,6 +116,7 @@ meant bare-metal **C on an STM32**, **WebAuthn** experiments in the browser, a l
 
 <br />
 
+- Website: **[kelvinyau1.pages.dev](https://kelvinyau1.pages.dev/)** — Kelvin's Town, my personal site
 - Email: **yaunganwai@gmail.com**
 - GitHub: **[@yyyyyyynw](https://github.com/yyyyyyynw)**
 - Open to: **internships, course-project collabs, and anything auth- or embedded-related**
