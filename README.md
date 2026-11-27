@@ -13,10 +13,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:7C3AED&height=200&section=header&text=Kelvin%20YAU&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Information%20Engineering%20%40%20CUHK&descAlignY=60&descSize=18" alt="Kelvin YAU — Information Engineering at CUHK" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:7C3AED&height=200&section=header&text=Kelvin%20YAU&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Information%20Engineering%20%40%20CUHK%20%C2%B7%20Embedded%20%26%20Applied%20ML&descAlignY=60&descSize=17" alt="Kelvin YAU — Information Engineering at CUHK" width="100%" />
 
 <a href="https://github.com/yyyyyyynw">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=620&lines=Hi+there%2C+I'm+Kelvin+%F0%9F%91%8B;Information+Engineering+student+%40+CUHK;Building+auth+systems+and+web+tools" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=680&lines=Hi+there%2C+I'm+Kelvin+%F0%9F%91%8B;Information+Engineering+student+%40+CUHK;STM32+firmware%2C+WebAuthn+labs%2C+speech+ML" alt="Typing SVG" />
 </a>
 
 <br />
@@ -29,7 +29,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=yyyyyyynw&label=Profile%20views&color=2F81F7&style=flat-square" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/yyyyyyynw?label=Followers&style=flat-square&color=2F81F7" alt="Followers" />
-<img src="https://img.shields.io/badge/Focus-Authentication%20%26%20Web%20Systems-7C3AED?style=flat-square" alt="Focus" />
+<img src="https://img.shields.io/badge/Focus-Embedded%20%C2%B7%20Auth%20%C2%B7%20Applied%20ML-7C3AED?style=flat-square" alt="Focus" />
 
 </div>
 
@@ -37,25 +37,30 @@
 
 I'm an **Information Engineering** student at **The Chinese University of Hong Kong**.
 I like problems with a "does it actually work?" test at the end — most of what I build
-turns into a small system I can run, measure, and break on purpose.
+turns into a small system I can run, measure, and break on purpose. Lately that has
+meant bare-metal **C on an STM32**, **WebAuthn** experiments in the browser, and a
+little **speech ML** on the side.
 
 - 🎓 BEng in **Information Engineering**, The Chinese University of Hong Kong
-- 🔐 Currently building **[Beyond TOTP](https://github.com/yyyyyyynw/IERG4220Project)** — a reproducible browser lab comparing passwords + TOTP, synced passkeys, and hardware FIDO2 keys
-- 🌐 Interested in **authentication, web systems, and applied Python**
+- 🔐 **[Beyond TOTP](https://github.com/yyyyyyynw/IERG4220Project)** — a reproducible Chrome/CDP lab comparing password + TOTP, synced passkeys, and hardware FIDO2 keys on phishing resistance and account recovery
+- 🎮 **[Snake on STM32](https://github.com/yyyyyyynw/IERG3810)** — five bare-metal lab exercises plus a full Snake game on an STM32F103ZE board with a 240×320 TFT LCD
+- 🎙 **[Lyrics Recognition](https://github.com/yyyyyyynw/IERG4320)** — Demucs vocal separation → fine-tuned Wav2Vec2 transcription, scored with WER and wrapped in a Gradio demo
+- 🌐 Interested in **embedded systems, authentication, and applied machine learning**
 - 🧪 I prefer projects I can measure: reproducible experiments beat slideware
-- 🧰 Working with **Python, Flask, SQLite, HTML/CSS/JS, Git**
+- 🧰 Working with **C, Python, PyTorch, Flask, SQLite, WebAuthn, HTML/CSS/JS, Git**
 - ⚡ Fun fact: my handle has seven y's in it — I still can't explain why
 
 ## 🧰 Tech stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,c,cpp,html,css,js,flask,sqlite,git,github,linux,vscode&theme=dark&perline=6" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=c,py,pytorch,flask,sqlite,html,css,js,git,github,linux,vscode&theme=dark&perline=6" alt="Tech stack" />
 
 <br /><br />
 
 <img src="https://img.shields.io/badge/Currently-WebAuthn%20%26%20FIDO2-2F81F7?style=flat-square" alt="Currently learning WebAuthn and FIDO2" />
-<img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Collabs-7C3AED?style=flat-square" alt="Open to internships and collaborations" />
+<img src="https://img.shields.io/badge/Also-STM32%20Bare--Metal%20C-7C3AED?style=flat-square" alt="Also working in bare-metal STM32 C" />
+<img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Collabs-2F81F7?style=flat-square" alt="Open to internships and collaborations" />
 
 </div>
 
@@ -76,10 +81,17 @@ turns into a small system I can run, measure, and break on purpose.
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| **[Beyond TOTP](https://github.com/yyyyyyynw/IERG4220Project)** | IERG4220 final project: compares password + TOTP, synced passkeys, and hardware FIDO2 keys on phishing resistance and account recovery. | `Python` · `Flask` · `WebAuthn` |
-| **[PhoneNumberQQ](https://github.com/yyyyyyynw/PhoneNumberQQ)** | Python batch lookup tool that works through a CSV of phone numbers and resumes long runs where they stopped. | `Python` · `CSV` |
-| **[IERG4320](https://github.com/yyyyyyynw/IERG4320)** | Course project: a website that recognises song lyrics. | `Web` |
-| **[IERG3810](https://github.com/yyyyyyynw/IERG3810)** | Labs and term project for IERG3810 (2025–26 Term 1). | `Coursework` |
+| **[Beyond TOTP](https://github.com/yyyyyyynw/IERG4220Project)** | IERG4220 project: a self-contained testbed that compares password + TOTP, synced passkeys, and hardware FIDO2 keys on phishing resistance and account recovery, using real WebAuthn ceremonies through CDP virtual authenticators. | `Python` · `Flask` · `WebAuthn` · `SQLite` |
+| **[Snake on STM32](https://github.com/yyyyyyynw/IERG3810)** | IERG3810 coursework: five labs (GPIO, USART, FSMC/TFT, interrupts, timers), plus a six-mode Snake game with moving obstacles, persistent high score, and buzzer/LED feedback on an STM32F103ZE. | `C` · `STM32` · `Keil MDK` |
+| **[Lyrics Recognition](https://github.com/yyyyyyynw/IERG4320)** | IERG4320 project: a Demucs + fine-tuned Wav2Vec2 pipeline that extracts lyrics from songs, with WER evaluation, plots, and a Gradio web demo. | `Python` · `PyTorch` · `Gradio` |
+
+## 🧭 Repository map
+
+| Repo | Focus |
+| :--- | :--- |
+| **[IERG4220Project](https://github.com/yyyyyyynw/IERG4220Project)** | WebAuthn / FIDO2 research testbed and report |
+| **[IERG3810](https://github.com/yyyyyyynw/IERG3810)** | Embedded C labs and the Snake mini-project |
+| **[IERG4320](https://github.com/yyyyyyynw/IERG4320)** | Speech separation + ASR coursework |
 
 <details>
 <summary><b>🌱 What I'm learning right now</b></summary>
@@ -87,7 +99,8 @@ turns into a small system I can run, measure, and break on purpose.
 <br />
 
 - **WebAuthn &amp; FIDO2 internals** — origins, RP IDs, and what "phishing-resistant" actually guarantees
-- **Coursework** — IERG3810, IERG4320, and the 4220 project
+- **Bare-metal embedded C** — peripherals, interrupts, and timers on the STM32F103ZE
+- **Speech ML** — vocal separation, CTC fine-tuning, and how to measure WER honestly
 - **Experiment design** — writing harnesses that produce numbers I can trust
 
 </details>
@@ -99,11 +112,11 @@ turns into a small system I can run, measure, and break on purpose.
 
 - Email: **yaunganwai@gmail.com**
 - GitHub: **[@yyyyyyynw](https://github.com/yyyyyyynw)**
-- Open to: **internships, course-project collabs, and anything auth-related**
+- Open to: **internships, course-project collabs, and anything auth- or embedded-related**
 
 </details>
 
-> “Programs must be written for people to read, and only incidentally for machines to execute.” — Harold Abelson
+> "Programs must be written for people to read, and only incidentally for machines to execute." — Harold Abelson
 
 <div align="center">
 
